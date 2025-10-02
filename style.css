@@ -1,0 +1,91 @@
+body {
+  background: linear-gradient(135deg, #2c3e50 0%, #000000 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.quiz-container {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  max-width: 700px;
+  width: 90%;
+  margin: 20px;
+}
+.quiz-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.quiz-header h1 {
+  color: #2c3e50;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.progress {
+  height: 8px;
+  margin-bottom: 30px;
+  background-color: #e9ecef;
+}
+.progress-bar {
+  background: linear-gradient(90deg, #2c3e50 0%, #000000 100%);
+  transition: width 0.3s ease;
+}
+.question-text {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 25px;
+}
+.option-btn {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 2px solid #e9ecef;
+  background: white;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.option-btn:hover {
+  border-color: #2c3e50;
+  background: #f8f9fa;
+  transform: translateX(5px);
+}
+.option-btn.selected {
+  border-color: #2c3e50;
+  background: #e9ecef;
+}
+.btn-next {
+  background: linear-gradient(90deg, #2c3e50 0%, #000000 100%);
+  border: none;
+  padding: 12px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: transform 0.2s ease;
+}
+.btn-next:hover {
+  transform: scale(1.05);
+}
+.result-container {
+  text-align: center;
+}
+.score-display {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 30px 0;
+}
+.result-message {
+  font-size: 1.5rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+.hidden {
+  display: none;
+}
